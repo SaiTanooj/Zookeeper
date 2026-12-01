@@ -1,0 +1,46 @@
+{
+  "servers": 5,
+  "target": "follower",
+  "ops": 1000,
+  "latency": {
+    "create": {
+      "n": 1000,
+      "mean_ms": 7.035,
+      "p50_ms": 7.353,
+      "p95_ms": 10.783,
+      "p99_ms": 14.226,
+      "max_ms": 51.062
+    },
+    "set_data": {
+      "n": 1000,
+      "mean_ms": 9.412,
+      "p50_ms": 8.849,
+      "p95_ms": 11.632,
+      "p99_ms": 18.424,
+      "max_ms": 55.284
+    },
+    "get_data": {
+      "n": 1000,
+      "mean_ms": 1.884,
+      "p50_ms": 1.828,
+      "p95_ms": 2.689,
+      "p99_ms": 3.778,
+      "max_ms": 4.926
+    },
+    "sync+get_data": {
+      "n": 1000,
+      "mean_ms": 10.896,
+      "p50_ms": 10.342,
+      "p95_ms": 13.427,
+      "p99_ms": 18.115,
+      "max_ms": 63.431
+    }
+  },
+  "throughput": {
+    "clients": 8,
+    "seconds": 5.03,
+    "writes": 755,
+    "writes_per_s": 150.1
+  },
+  "when": "2026-12-01 01:03:17"
+}

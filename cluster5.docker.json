@@ -1,0 +1,29 @@
+{
+  "servers": {
+    "1": {
+      "host": "zk1",
+      "client_port": 2181,
+      "peer_port": 2881
+    },
+    "2": {
+      "host": "zk2",
+      "client_port": 2182,
+      "peer_port": 2882
+    },
+    "3": {
+      "host": "zk3",
+      "client_port": 2183,
+      "peer_port": 2883
+    },
+    "4": {
+      "host": "zk4",
+      "client_port": 2184,
+      "peer_port": 2884
+    },
+    "5": {
+      "host": "zk5",
+      "client_port": 2185,
+      "peer_port": 2885
+    }
+  }
+}
