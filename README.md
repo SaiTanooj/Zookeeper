@@ -4,6 +4,20 @@ This project deals with the ZooKeeper architecture: we are implementing a
 ZooKeeper-style coordination service (see `ZooKeeper_Go_Project_Writeup_v2.pdf`
 for the original proposal; we are building it in Python with FLE + ZAB).
 
+## Where everything is
+
+Each day is a self-contained folder that started as a copy of the previous day:
+
+| Folder | What it adds | Tests | Document |
+|---|---|---|---|
+| `.` (this folder) | Day 1: data tree, Fast Leader Election, client | 32 | `docs/Day1_Architecture.pdf` |
+| `day2/` | ZAB replication, durable log + snapshots, sessions | 56 | `day2/docs/Day2_Architecture.pdf` |
+| `day3/` | Session expiry, watches, sync, client failover, recipes (lock, election, group, config) | 82 | `day3/docs/Day3_Architecture.pdf` |
+| `day4/` | **Final version:** fault injection, consistency checker, benchmarks, failover timing, Docker, scripted demo | 94 | `day4/docs/Day4_Evaluation.pdf` |
+
+**Use `day4/` for the demo and the evaluation.** Each folder's README has its commands; run
+them from inside that folder. All folders share the virtual environment `.venv` here.
+
 ## ZooKeeper-style coordination service in Python: Day 1
 
 A simplified ZooKeeper built in Python with asyncio and gRPC. Day 1 covers:

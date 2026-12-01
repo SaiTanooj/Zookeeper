@@ -1,0 +1,118 @@
+{
+  "servers": 3,
+  "runs": [
+    {
+      "killed": 3,
+      "elected_ms": 240.0,
+      "first_write_ms": 253.8
+    },
+    {
+      "killed": 2,
+      "elected_ms": 242.6,
+      "first_write_ms": 261.9
+    },
+    {
+      "killed": 3,
+      "elected_ms": 275.7,
+      "first_write_ms": 280.3
+    },
+    {
+      "killed": 2,
+      "elected_ms": 304.8,
+      "first_write_ms": 308.4
+    },
+    {
+      "killed": 3,
+      "elected_ms": 271.4,
+      "first_write_ms": 269.8
+    },
+    {
+      "killed": 2,
+      "elected_ms": 298.5,
+      "first_write_ms": 301.1
+    },
+    {
+      "killed": 3,
+      "elected_ms": 259.2,
+      "first_write_ms": 265.8
+    },
+    {
+      "killed": 2,
+      "elected_ms": 242.0,
+      "first_write_ms": 245.4
+    },
+    {
+      "killed": 3,
+      "elected_ms": 276.8,
+      "first_write_ms": 280.3
+    },
+    {
+      "killed": 2,
+      "elected_ms": 262.0,
+      "first_write_ms": 267.1
+    },
+    {
+      "killed": 3,
+      "elected_ms": 280.1,
+      "first_write_ms": 272.9
+    },
+    {
+      "killed": 2,
+      "elected_ms": 267.3,
+      "first_write_ms": 272.5
+    },
+    {
+      "killed": 3,
+      "elected_ms": 293.4,
+      "first_write_ms": 302.4
+    },
+    {
+      "killed": 2,
+      "elected_ms": 286.9,
+      "first_write_ms": 290.2
+    },
+    {
+      "killed": 3,
+      "elected_ms": 246.9,
+      "first_write_ms": 253.4
+    },
+    {
+      "killed": 2,
+      "elected_ms": 296.5,
+      "first_write_ms": 305.3
+    },
+    {
+      "killed": 3,
+      "elected_ms": 278.3,
+      "first_write_ms": 284.3
+    },
+    {
+      "killed": 2,
+      "elected_ms": 261.1,
+      "first_write_ms": 265.1
+    },
+    {
+      "killed": 3,
+      "elected_ms": 264.8,
+      "first_write_ms": 260.8
+    },
+    {
+      "killed": 2,
+      "elected_ms": 283.6,
+      "first_write_ms": 287.9
+    }
+  ],
+  "elected": {
+    "median_ms": 273.5,
+    "p95_ms": 298.8,
+    "max_ms": 304.8,
+    "min_ms": 240.0
+  },
+  "first_write": {
+    "median_ms": 272.7,
+    "p95_ms": 305.5,
+    "max_ms": 308.4,
+    "min_ms": 245.4
+  },
+  "when": "2026-12-01 01:03:50"
+}

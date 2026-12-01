@@ -1,0 +1,43 @@
+# A 5-server cluster in Docker. Host ports 2181-2185 match cluster5.json.
+#
+#   docker compose -f docker-compose.5.yml up --build -d
+#   python -m zk.tools.status --config cluster5.json
+
+x-server: &server
+  build: .
+  image: zk-python:day4
+  restart: "no"
+
+services:
+  zk1:
+    <<: *server
+    command: ["--id", "1", "--config", "cluster5.docker.json"]
+    ports: ["2181:2181"]
+    volumes: ["zk1-data:/data"]
+  zk2:
+    <<: *server
+    command: ["--id", "2", "--config", "cluster5.docker.json"]
+    ports: ["2182:2182"]
+    volumes: ["zk2-data:/data"]
+  zk3:
+    <<: *server
+    command: ["--id", "3", "--config", "cluster5.docker.json"]
+    ports: ["2183:2183"]
+    volumes: ["zk3-data:/data"]
+  zk4:
+    <<: *server
+    command: ["--id", "4", "--config", "cluster5.docker.json"]
+    ports: ["2184:2184"]
+    volumes: ["zk4-data:/data"]
+  zk5:
+    <<: *server
+    command: ["--id", "5", "--config", "cluster5.docker.json"]
+    ports: ["2185:2185"]
+    volumes: ["zk5-data:/data"]
+
+volumes:
+  zk1-data:
+  zk2-data:
+  zk3-data:
+  zk4-data:
+  zk5-data:

@@ -1,0 +1,39 @@
+# A 3-server cluster in Docker.
+#
+#   docker compose up --build -d
+#   python -m zk.tools.status                 # from the host: same ports as cluster.json
+#   python -m zk.tools.cli create /app hello
+#   docker compose kill zk1                   # crash a server
+#   docker compose start zk1                  # bring it back (data kept in its volume)
+#   docker compose down -v                    # stop and delete the data
+#
+# Inside the network the servers find each other by name (zk1, zk2, zk3).
+# The client ports are published on the host as 2181-2183, so the normal
+# cluster.json works for the tools on the host.
+
+x-server: &server
+  build: .
+  image: zk-python:day4
+  restart: "no"
+
+services:
+  zk1:
+    <<: *server
+    command: ["--id", "1", "--config", "cluster.docker.json"]
+    ports: ["2181:2181"]
+    volumes: ["zk1-data:/data"]
+  zk2:
+    <<: *server
+    command: ["--id", "2", "--config", "cluster.docker.json"]
+    ports: ["2182:2182"]
+    volumes: ["zk2-data:/data"]
+  zk3:
+    <<: *server
+    command: ["--id", "3", "--config", "cluster.docker.json"]
+    ports: ["2183:2183"]
+    volumes: ["zk3-data:/data"]
+
+volumes:
+  zk1-data:
+  zk2-data:
+  zk3-data:
